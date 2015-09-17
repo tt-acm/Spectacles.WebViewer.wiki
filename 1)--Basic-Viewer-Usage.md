@@ -1,7 +1,8 @@
 # The Basics
 This page will document how to use the full page viewer application.  Most of the functionality we outline below is accessed in the dropdowns located in the app's upper left hand corner.
-![](https://raw.githubusercontent.com/tt-acm/Spectacles.WebViewer/gh-pages/docs/wiki%20assets/UI.PNG)
-
+![](https://raw.githubusercontent.com/tt-acm/Spectacles.WebViewer/gh-pages/docs/wiki%20assets/UI.PNG)  
+[[Navigation|navigation]]
+[[Open Files|open files]]
 
 # Navigation
 The Spectacles viewer uses the THREE.js OrbitControls controller to allow for intuitive navigation within the 3d model.  
