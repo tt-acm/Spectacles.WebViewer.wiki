@@ -25,7 +25,7 @@ The Spectacles viewer uses the THREE.js OrbitControls controller to allow for in
 ### Load a .json file from your local machine
 First things first - we need a Spectacles.json file to view.  Get your hands on an exporter for either Grasshopper or Revit and export a .json file.  Or download one from the /samples directory in this repo (make sure to download the raw file from github).
 
-Once you have a .json file on your machine, fire up the viewer and press the File > Open Spectacles Files button.  Then, select a file from your hard drive using the 'Choose File' button in the dialog box.
+Once you have a .json file on your machine, fire up the viewer and press the File > Open Spectacles Files button.  Then, select a file from your hard drive using the 'Choose File' button in the dialog box.  
 ![](https://raw.githubusercontent.com/tt-acm/Spectacles.WebViewer/gh-pages/docs/wiki%20assets/OpenFiles_2.PNG)
 
 ### Load a .json file from a public URL
