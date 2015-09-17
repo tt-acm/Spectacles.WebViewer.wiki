@@ -76,6 +76,6 @@ Use this control to specify the selected object's color.
 ### Views Dropdown
 This control is populated with views that were defined in the exported .json file.
 
-# Layers
-![](https://github.com/tt-acm/Spectacles.WebViewer/blob/gh-pages/docs/wiki%20assets/LayersUI.PNG)
+# Layers  
+![](https://github.com/tt-acm/Spectacles.WebViewer/blob/gh-pages/docs/wiki%20assets/LayersUI.PNG)  
 This dropdown is populated with all of the layers that exist in a model.  Layers can be specified in Grasshopper, and are automatically populated in the Revit Exporter using Revit's element category system.
