@@ -44,6 +44,6 @@ Talk generally about selection and attribute display.
 * **Selected Object Color**
 * **View**
 
-### Layres
+### Layers
 Talk generally about Layers.
 
