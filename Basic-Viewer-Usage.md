@@ -61,12 +61,21 @@ These lights provide relief - without them, objects render completely flat.
 This is still pretty unpolished, but when enabled, shadows are cast from a fixed light source.  We are planning on providing a Azimuth / Altitude UI to move that source to simulate the sun.  See issue #14.
 
 # View and Selection
-Talk generally about selection and attribute display.
+![](https://raw.githubusercontent.com/tt-acm/Spectacles.WebViewer/gh-pages/docs/wiki%20assets/ViewAndSelectionUI.PNG)
+Spectacles provides a few functions to control view within the model.  Authors can define views in their .json files using the exporters, and these views will be able to be recalled in Spectacles' Views dropdown.  Objects in the model can be selected by pointing and clicking, and if they have any attributes, we'll display those in a little pop-up window.  Users can zoom to the extents of a model, zoom in to a selected object, and can specify the color of the selected object.
 
-* **Zoom Extents**
-* **Zoom Selected**
-* **Selected Object Color**
-* **View**
+### Zoom Extents
+This command zooms the camera out so it can see everything in the scene.
+
+### Zoom Selected  
+This command zooms in to the currently selected object, and centers the model's rotation on that object.  Very useful for navigating in large models!
+
+### Selected Object Color 
+Use this control to specify the selected object's color. 
+
+### Views Dropdown
+This control is populated with views that were defined in the exported .json file.
 
 # Layers
-Talk generally about Layers.
+![](https://github.com/tt-acm/Spectacles.WebViewer/blob/gh-pages/docs/wiki%20assets/LayersUI.PNG)
+This dropdown is populated with all of the layers that exist in a model.  Layers can be specified in Grasshopper, and are automatically populated in the Revit Exporter using Revit's element category system.
