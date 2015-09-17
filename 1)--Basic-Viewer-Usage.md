@@ -31,21 +31,29 @@ Once you have a .json file on your machine, fire up the viewer and press the Fil
 ### Load a .json file from a public URL
 Spectacles can also open files that are hosted on the web.  Because of security issues concerning json data, only certain hosts can serve .json files properly.  Dropbox public files work, as do raw json files served from Github.  To load a hosted file, paste it's URL into the files dialog, and press 'Open from URL'.
 
-
+# Scene Controls
 ### Background Color
-
+Use this control to set the background color of the scene.  
+![](https://raw.githubusercontent.com/tt-acm/Spectacles.WebViewer/gh-pages/docs/wiki%20assets/BackgroundColor.PNG)
 
 ### Stats
+Toggle this setting to show the stats element in the lower left hand corner of the viewer.  This shows how fast the model is currently running in the browser.  
+![](https://raw.githubusercontent.com/tt-acm/Spectacles.WebViewer/gh-pages/docs/wiki%20assets/Stats.PNG)
 
+# Lighting
+![](https://raw.githubusercontent.com/tt-acm/Spectacles.WebViewer/gh-pages/docs/wiki%20assets/LightingUI.PNG)  
+What THREE.js renders on the screen is computed using a camera, lights, geometries and materials.  A detailed discussion of how this works is certainly beyond the scope of this wiki - please read up on threejs.org for more info.  Suffice it to say that all scenes need some lights, and Spectacles includes a lighting rig that should work for most AEC applications.
 
-### Lighting
-* **Ambient Light Color** This light affects all objects in the THREE.js scene globally.  We set this to a darker grey by default.
+### Ambient Light Color
+This light affects all objects in the THREE.js scene globally.  We set this to a darker grey by default.
 
-* **Point Lights Color** These lights provide relief - without them, objects render completely flat.
+### Point Lights Color
+These lights provide relief - without them, objects render completely flat.
 
-* **Shadows** This is still pretty unpolished, but when enabled, shadwos are cast from a fixed light source.  We are planning on providing a Azimuth / Altitude UI to move that source to simulate the sun.  See issue #14.
+### Shadows 
+This is still pretty unpolished, but when enabled, shadows are cast from a fixed light source.  We are planning on providing a Azimuth / Altitude UI to move that source to simulate the sun.  See issue #14.
 
-### View and Selection
+# View and Selection
 Talk generally about selection and attribute display.
 
 * **Zoom Extents**
