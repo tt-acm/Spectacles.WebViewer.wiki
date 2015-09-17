@@ -1,5 +1,5 @@
 # Welcome to the Spectacles.WebViewer wiki!
 
-### The pages below document how to use, customize, and contribute to Spectacles.
+### This wiki documents how to use, customize, and contribute to Spectacles.  Hit the links in the Pages list to the right to get started.
 
 
