@@ -3,10 +3,12 @@ This page will document how to use the full page viewer application.  Most of th
 ![](https://raw.githubusercontent.com/tt-acm/Spectacles.WebViewer/gh-pages/docs/wiki%20assets/UI.PNG) 
 
 ### Table of Contents
-**[Navigation](https://github.com/tt-acm/Spectacles.WebViewer/wiki/Basic-Viewer-Usage#navigation)  
+[Navigation](https://github.com/tt-acm/Spectacles.WebViewer/wiki/Basic-Viewer-Usage#navigation)  
 [Open Files](https://github.com/tt-acm/Spectacles.WebViewer/wiki/Basic-Viewer-Usage#open-files)  
 [Scene Controls](https://github.com/tt-acm/Spectacles.WebViewer/wiki/Basic-Viewer-Usage#scene-controls)  
-[Lighting](https://github.com/tt-acm/Spectacles.WebViewer/wiki/Basic-Viewer-Usage#lighting)  **
+[Lighting](https://github.com/tt-acm/Spectacles.WebViewer/wiki/Basic-Viewer-Usage#lighting)  
+[View and Selection](https://github.com/tt-acm/Spectacles.WebViewer/wiki/Basic-Viewer-Usage#view-and-selection)  
+[Layers](https://github.com/tt-acm/Spectacles.WebViewer/wiki/Basic-Viewer-Usage#layers)  
 
 # Navigation
 The Spectacles viewer uses the THREE.js OrbitControls controller to allow for intuitive navigation within the 3d model.  
@@ -66,5 +68,5 @@ Talk generally about selection and attribute display.
 * **Selected Object Color**
 * **View**
 
-### Layers
+# Layers
 Talk generally about Layers.
