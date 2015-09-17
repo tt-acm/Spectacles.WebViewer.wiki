@@ -1,13 +1,9 @@
 # The Basics
+This page will document how to use the full page viewer application.  Most of the functionality we outline below is accessed in the dropdowns located in the app's upper left hand corner.
+![](https://raw.githubusercontent.com/tt-acm/Spectacles.WebViewer/gh-pages/docs/wiki%20assets/UI.PNG)
 
 
-### Load a .json file from your local machine
-link to the exporters (both repos and downloads).  Talk a bit about how file size affects viewer performance --- It's not just the total number of faces, but also the number of individual meshes that affect latency.
-
-### Load a .json file from a public URL
-mention the CORS issue here, and say that dropbox and github are hosts that will work.
-
-### Navigation
+# Navigation
 The Spectacles viewer uses the THREE.js OrbitControls controller to allow for intuitive navigation within the 3d model.  
 
 **When using a mouse:** 
@@ -20,7 +16,20 @@ The Spectacles viewer uses the THREE.js OrbitControls controller to allow for in
 * single-finger drag to rotate
 * triple-finger drag to pan
 * pinch to zoom
-* touch an object to select it
+* touch an object to select it  
+
+
+#Open Files
+![](https://raw.githubusercontent.com/tt-acm/Spectacles.WebViewer/gh-pages/docs/wiki%20assets/OpenFiles.PNG)
+
+### Load a .json file from your local machine
+First things first - we need a Spectacles.json file to view.  Get your hands on an exporter for either Grasshopper or Revit and export a .json file.  Or download one from the /samples directory in this repo (make sure to download the raw file from github).
+
+Once you have a .json file on your machine, fire up the viewer and press the File > Open Spectacles Files button.  Then, select a file from your hard drive using the 'Choose File' button in the dialog box.
+![](https://raw.githubusercontent.com/tt-acm/Spectacles.WebViewer/gh-pages/docs/wiki%20assets/OpenFiles_2.PNG)
+
+### Load a .json file from a public URL
+Spectacles can also open files that are hosted on the web.  Because of security issues concerning json data, only certain hosts can serve .json files properly.  Dropbox public files work, as do raw json files served from Github.  To load a hosted file, paste it's URL into the files dialog, and press 'Open from URL'.
 
 
 ### Background Color
@@ -46,4 +55,3 @@ Talk generally about selection and attribute display.
 
 ### Layers
 Talk generally about Layers.
-
