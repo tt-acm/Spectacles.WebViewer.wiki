@@ -9,7 +9,7 @@ This is the easiest way to contribute to Spectacles - use our [issues page](http
 Find a bug???  Please let us know!  Use the [issues page](https://github.com/tt-acm/Spectacles.WebViewer/issues) and do your best to describe what went wrong.
 
 # Contribute to the Source Code - fork and pull request
-If you'd like to contribute to the Spectacles Viewer's source code, you should fork the repo, commit your changes, and submit a pull request back to this repo.  If that all sounds like nonsense to you, give this a quick read.  If you want to get involved but are not quite sure how to get started or what to build, have a look at our [help-wanted issues](https://github.com/tt-acm/Spectacles.WebViewer/labels/help%20wanted). 
+If you'd like to contribute to the Spectacles Viewer's source code, you should fork the repo, commit your changes, and submit a pull request back to this repo.  If that all sounds like nonsense to you, [give this a quick read](https://help.github.com/articles/using-pull-requests/).  If you want to get involved but are not quite sure how to get started or what to build, have a look at our [help-wanted issues](https://github.com/tt-acm/Spectacles.WebViewer/labels/help%20wanted) and see if anything interests you.  Feel free to ask questions inside of issues - that's what they are there for. 
 
 The project's source code is in the root of the repo, so that the client side app can run cleanly at this repo's github.io page.  The SPECTACLES.js library itself is in the /js directory, along with a file called APP_INIT.js which contains the jQuery $(document).ready() callback (which initializes the Spectacles viewer).
 
